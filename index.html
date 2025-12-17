@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileTools Pro - Optimize & Convert PDFs, Images Online</title>
+    <meta name="description" content="Free online file optimization tools: Compress PDF, PDF to Word converter, Merge PDF, Image Compression. No registration required, 100% client-side processing.">
+    <meta name="keywords" content="PDF compression, PDF to Word, merge PDF, image compression, free online tools, file optimization">
+    <meta name="author" content="FileTools Pro">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #334155;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo i {
+            font-size: 2.2rem;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .tagline {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 4px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Main Content */
+        main {
+            padding: 2rem 0 4rem;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .page-title h2 {
+            font-size: 2.5rem;
+            color: #1e293b;
+            margin-bottom: 0.5rem;
+        }
+
+        .page-title p {
+            color: #64748b;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Tools Section */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .tool-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.8rem;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .tool-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #e0e7ff 0%, #ede9fe 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.2rem;
+        }
+
+        .tool-icon i {
+            font-size: 2rem;
+            color: #4f46e5;
+        }
+
+        .tool-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            color: #1e293b;
+        }
+
+        .tool-card p {
+            color: #64748b;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .use-tool-btn {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.8rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.3s;
+            width: 100%;
+        }
+
+        .use-tool-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Ad Container */
+        .ad-container {
+            margin: 2.5rem 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .ad-placeholder {
+            background-color: #f1f5f9;
+            border: 2px dashed #cbd5e1;
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            color: #64748b;
+            width: 100%;
+            max-width: 728px;
+        }
+
+        .ad-placeholder h3 {
+            margin-bottom: 1rem;
+            color: #475569;
+        }
+
+        /* Features Section */
+        .features {
+            background-color: white;
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+            margin-bottom: 3rem;
+        }
+
+        .features h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #1e293b;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .feature-item i {
+            color: #4f46e5;
+            font-size: 1.5rem;
+            margin-top: 0.2rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e293b;
+            color: #cbd5e1;
+            padding: 3rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: white;
+            margin-bottom: 1.2rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.7rem;
+        }
+
+        .footer-section a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        /* Modal for Tools */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background-color: white;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #64748b;
+        }
+
+        .upload-area {
+            border: 2px dashed #cbd5e1;
+            border-radius: 8px;
+            padding: 3rem 1rem;
+            text-align: center;
+            margin: 1.5rem 0;
+            background-color: #f8fafc;
+            transition: border-color 0.3s;
+        }
+
+        .upload-area.dragover {
+            border-color: #4f46e5;
+            background-color: #e0e7ff;
+        }
+
+        .upload-area i {
+            font-size: 3rem;
+            color: #94a3b8;
+            margin-bottom: 1rem;
+        }
+
+        .file-list {
+            margin-top: 1.5rem;
+        }
+
+        .file-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.8rem;
+            background-color: #f1f5f9;
+            border-radius: 6px;
+            margin-bottom: 0.5rem;
+        }
+
+        .file-controls {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .control-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #64748b;
+            font-size: 1.1rem;
+        }
+
+        .tool-options {
+            margin: 1.5rem 0;
+        }
+
+        .option-group {
+            margin-bottom: 1.2rem;
+        }
+
+        .option-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .option-group select, .option-group input {
+            width: 100%;
+            padding: 0.7rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+
+        .process-btn {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.3s;
+            width: 100%;
+            margin-top: 1rem;
+            font-size: 1rem;
+        }
+
+        .process-btn:hover {
+            opacity: 0.9;
+        }
+
+        .result-area {
+            display: none;
+            margin-top: 1.5rem;
+            padding: 1.5rem;
+            background-color: #f0fdf4;
+            border-radius: 8px;
+            border: 1px solid #bbf7d0;
+        }
+
+        .result-area h4 {
+            color: #059669;
+            margin-bottom: 1rem;
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .download-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+            
+            nav ul {
+                gap: 1.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 1.5rem;
+                right: 20px;
+            }
+
+            nav {
+                display: none;
+                width: 100%;
+                margin-top: 1rem;
+            }
+
+            nav.active {
+                display: block;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .page-title h2 {
+                font-size: 2rem;
+            }
+
+            .features {
+                padding: 1.5rem;
+            }
+
+            .modal-content {
+                padding: 1.5rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .page-title h2 {
+                font-size: 1.7rem;
+            }
+            
+            .tool-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-tools"></i>
+                    <div>
+                        <h1>FileTools Pro</h1>
+                        <div class="tagline">Free Online File Optimization & Conversion</div>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="#tools">Tools</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-title">
+            <h2>Free Online File Optimization Tools</h2>
+            <p>Optimize and convert your PDFs and images instantly. 100% client-side processing ensures your files never leave your device.</p>
+        </div>
+
+        <!-- Ad Container -->
+        <div class="ad-container">
+            <div class="ad-placeholder">
+                <h3>Adsterra Ad Space (728x90)</h3>
+                <p>To display ads here, add your Adsterra ad code in this section.</p>
+                <p><small>Example: &lt;script src="https://example-adsterra-script.com/ads.js"&gt;&lt;/script&gt;</small></p>
+            </div>
+        </div>
+
+        <!-- Tools Section -->
+        <section id="tools" class="tools-section">
+            <h2 class="section-title">Our Tools</h2>
+            <div class="tools-grid">
+                <!-- Tool 1: Compress PDF -->
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>Compress PDF</h3>
+                    <p>Reduce PDF file size while preserving quality. Perfect for sharing and storage.</p>
+                    <button class="use-tool-btn" data-tool="compress-pdf">Use Tool</button>
+                </div>
+
+                <!-- Tool 2: PDF to Word -->
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <h3>PDF to Word</h3>
+                    <p>Convert PDF documents to editable Word files with high accuracy.</p>
+                    <button class="use-tool-btn" data-tool="pdf-to-word">Use Tool</button>
+                </div>
+
+                <!-- Tool 3: Merge PDF -->
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-copy"></i>
+                    </div>
+                    <h3>Merge PDF</h3>
+                    <p>Combine multiple PDF files into a single document in your preferred order.</p>
+                    <button class="use-tool-btn" data-tool="merge-pdf">Use Tool</button>
+                </div>
+
+                <!-- Tool 4: Image Compression -->
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-file-image"></i>
+                    </div>
+                    <h3>Image Compression</h3>
+                    <p>Compress JPG, PNG, GIF images without noticeable quality loss.</p>
+                    <button class="use-tool-btn" data-tool="image-compression">Use Tool</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad Container -->
+        <div class="ad-container">
+            <div class="ad-placeholder" style="max-width: 300px;">
+                <h3>Adsterra Ad Space (300x250)</h3>
+                <p>To display ads here, add your Adsterra ad code in this section.</p>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <h2>Why Choose FileTools Pro?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h3>100% Secure</h3>
+                        <p>All processing happens in your browser. Your files never leave your device.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-bolt"></i>
+                    <div>
+                        <h3>Fast Processing</h3>
+                        <p>Optimize files in seconds with our efficient client-side algorithms.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-laptop"></i>
+                    <div>
+                        <h3>No Installation</h3>
+                        <p>Use directly in your browser - no software downloads or registration required.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <div>
+                        <h3>Mobile Friendly</h3>
+                        <p>Works perfectly on all devices - desktop, tablet, and mobile.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FileTools Pro</h3>
+                    <p>Free online file optimization tools for everyday needs. No registration, no watermarks, no limits.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li><a href="#" data-tool="compress-pdf">Compress PDF</a></li>
+                        <li><a href="#" data-tool="pdf-to-word">PDF to Word</a></li>
+                        <li><a href="#" data-tool="merge-pdf">Merge PDF</a></li>
+                        <li><a href="#" data-tool="image-compression">Image Compression</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="mailto:support@filetoolspro.com">support@filetoolspro.com</a></li>
+                        <li><a href="#">Feedback</a></li>
+                        <li><a href="#">Report Issue</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 FileTools Pro. All rights reserved. This is a demo website for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Tools -->
+    <div class="modal" id="toolModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <div id="modalContent">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('mainNav').classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mainNav a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mainNav').classList.remove('active');
+            });
+        });
+
+        // Tool buttons functionality
+        document.querySelectorAll('.use-tool-btn, .footer-section a[data-tool]').forEach(button => {
+            button.addEventListener('click', function() {
+                const tool = this.getAttribute('data-tool');
+                openToolModal(tool);
+            });
+        });
+
+        // Modal functionality
+        const modal = document.getElementById('toolModal');
+        const closeModalBtn = document.getElementById('closeModal');
+        
+        closeModalBtn.addEventListener('click', function() {
+            modal.style.display = 'none';
+        });
+        
+        window.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+
+        // Function to open tool modal with specific tool
+        function openToolModal(tool) {
+            const modalContent = document.getElementById('modalContent');
+            let toolHTML = '';
+            
+            // Generate tool-specific HTML
+            switch(tool) {
+                case 'compress-pdf':
+                    toolHTML = `
+                        <h2>Compress PDF</h2>
+                        <p>Upload a PDF file to reduce its size. Choose compression level below.</p>
+                        
+                        <div class="upload-area" id="uploadArea">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <h3>Drag & Drop PDF File Here</h3>
+                            <p>or click to browse (Max: 50MB)</p>
+                            <input type="file" id="fileInput" accept=".pdf" style="display: none;">
+                        </div>
+                        
+                        <div class="tool-options">
+                            <div class="option-group">
+                                <label for="compressionLevel">Compression Level</label>
+                                <select id="compressionLevel">
+                                    <option value="low">Low Compression (Best Quality)</option>
+                                    <option value="medium" selected>Medium Compression (Recommended)</option>
+                                    <option value="high">High Compression (Smaller File)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="file-list" id="fileList"></div>
+                        
+                        <button class="process-btn" id="processBtn">Compress PDF</button>
+                        
+                        <div class="result-area" id="resultArea">
+                            <h4>Compression Complete!</h4>
+                            <p>Your file has been compressed from <span id="originalSize">10.2 MB</span> to <span id="compressedSize">5.1 MB</span> (50% reduction).</p>
+                            <button class="download-btn" id="downloadBtn">
+                                <i class="fas fa-download"></i> Download Compressed PDF
+                            </button>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'pdf-to-word':
+                    toolHTML = `
+                        <h2>PDF to Word Converter</h2>
+                        <p>Convert PDF to editable Word document (.docx) format.</p>
+                        
+                        <div class="upload-area" id="uploadArea">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <h3>Drag & Drop PDF File Here</h3>
+                            <p>or click to browse (Max: 50MB)</p>
+                            <input type="file" id="fileInput" accept=".pdf" style="display: none;">
+                        </div>
+                        
+                        <div class="tool-options">
+                            <div class="option-group">
+                                <label for="conversionMode">Conversion Mode</label>
+                                <select id="conversionMode">
+                                    <option value="text">Text Only (Faster)</option>
+                                    <option value="layout" selected>Preserve Layout (Recommended)</option>
+                                    <option value="images">Extract Images Only</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="file-list" id="fileList"></div>
+                        
+                        <button class="process-btn" id="processBtn">Convert to Word</button>
+                        
+                        <div class="result-area" id="resultArea">
+                            <h4>Conversion Complete!</h4>
+                            <p>Your PDF has been converted to Word format successfully.</p>
+                            <button class="download-btn" id="downloadBtn">
+                                <i class="fas fa-download"></i> Download Word Document
+                            </button>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'merge-pdf':
+                    toolHTML = `
+                        <h2>Merge PDF Files</h2>
+                        <p>Upload multiple PDF files and arrange them in the desired order.</p>
+                        
+                        <div class="upload-area" id="uploadArea">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <h3>Drag & Drop PDF Files Here</h3>
+                            <p>or click to browse multiple files (Max: 50MB each)</p>
+                            <input type="file" id="fileInput" accept=".pdf" multiple style="display: none;">
+                        </div>
+                        
+                        <div class="file-list" id="fileList">
+                            <p class="no-files">No files uploaded yet. Files will appear here.</p>
+                        </div>
+                        
+                        <div class="tool-options">
+                            <div class="option-group">
+                                <label>File Order (Drag to reorder)</label>
+                                <p>Arrange files in the order you want them to appear in the merged PDF.</p>
+                            </div>
+                        </div>
+                        
+                        <button class="process-btn" id="processBtn">Merge PDFs</button>
+                        
+                        <div class="result-area" id="resultArea">
+                            <h4>Merging Complete!</h4>
+                            <p>Your <span id="fileCount">3</span> PDF files have been merged into a single document.</p>
+                            <button class="download-btn" id="downloadBtn">
+                                <i class="fas fa-download"></i> Download Merged PDF
+                            </button>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'image-compression':
+                    toolHTML = `
+                        <h2>Image Compression</h2>
+                        <p>Upload images to reduce file size while maintaining visual quality.</p>
+                        
+                        <div class="upload-area" id="uploadArea">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <h3>Drag & Drop Images Here</h3>
+                            <p>or click to browse (JPG, PNG, GIF, WebP - Max: 20MB each)</p>
+                            <input type="file" id="fileInput" accept="image/*" multiple style="display: none;">
+                        </div>
+                        
+                        <div class="tool-options">
+                            <div class="option-group">
+                                <label for="imageQuality">Image Quality</label>
+                                <select id="imageQuality">
+                                    <option value="high">High Quality (90%)</option>
+                                    <option value="medium" selected>Medium Quality (75%)</option>
+                                    <option value="low">Low Quality (50%)</option>
+                                </select>
+                            </div>
+                            <div class="option-group">
+                                <label for="imageFormat">Output Format</label>
+                                <select id="imageFormat">
+                                    <option value="original">Keep Original Format</option>
+                                    <option value="jpg" selected>JPG</option>
+                                    <option value="png">PNG</option>
+                                    <option value="webp">WebP</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="file-list" id="fileList"></div>
+                        
+                        <button class="process-btn" id="processBtn">Compress Images</button>
+                        
+                        <div class="result-area" id="resultArea">
+                            <h4>Compression Complete!</h4>
+                            <p>Your images have been compressed. Total size reduced by <span id="reductionPercent">45%</span>.</p>
+                            <button class="download-btn" id="downloadBtn">
+                                <i class="fas fa-download"></i> Download Compressed Images (ZIP)
+                            </button>
+                        </div>
+                    `;
+                    break;
+            }
+            
+            modalContent.innerHTML = toolHTML;
+            modal.style.display = 'flex';
+            
+            // Initialize the tool functionality
+            initToolFunctionality(tool);
+        }
+
+        // Initialize tool functionality after modal is opened
+        function initToolFunctionality(tool) {
+            const uploadArea = document.getElementById('uploadArea');
+            const fileInput = document.getElementById('fileInput');
+            const fileList = document.getElementById('fileList');
+            const processBtn = document.getElementById('processBtn');
+            const resultArea = document.getElementById('resultArea');
+            const downloadBtn = document.getElementById('downloadBtn');
+            
+            // File upload functionality
+            uploadArea.addEventListener('click', function() {
+                fileInput.click();
+            });
+            
+            fileInput.addEventListener('change', function(e) {
+                handleFiles(e.target.files, tool);
+            });
+            
+            // Drag and drop functionality
+            ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+                uploadArea.addEventListener(eventName, preventDefaults, false);
+            });
+            
+            function preventDefaults(e) {
+                e.preventDefault();
+                e.stopPropagation();
+            }
+            
+            ['dragenter', 'dragover'].forEach(eventName => {
+                uploadArea.addEventListener(eventName, highlight, false);
+            });
+            
+            ['dragleave', 'drop'].forEach(eventName => {
+                uploadArea.addEventListener(eventName, unhighlight, false);
+            });
+            
+            function highlight() {
+                uploadArea.classList.add('dragover');
+            }
+            
+            function unhighlight() {
+                uploadArea.classList.remove('dragover');
+            }
+            
+            uploadArea.addEventListener('drop', function(e) {
+                const dt = e.dataTransfer;
+                const files = dt.files;
+                handleFiles(files, tool);
+            });
+            
+            // Process button functionality
+            processBtn.addEventListener('click', function() {
+                // Simulate processing
+                processBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                processBtn.disabled = true;
+                
+                // Show result after delay (simulating processing time)
+                setTimeout(() => {
+                    processBtn.innerHTML = 'Process Complete';
+                    resultArea.style.display = 'block';
+                    
+                    // Scroll to result
+                    resultArea.scrollIntoView({ behavior: 'smooth' });
+                }, 1500);
+            });
+            
+            // Download button functionality
+            downloadBtn.addEventListener('click', function() {
+                alert('In a real implementation, this would download the processed file. This is a demo.');
+            });
+        }
+        
+        // Handle uploaded files
+        function handleFiles(files, tool) {
+            const fileList = document.getElementById('fileList');
+            
+            // Clear "no files" message if present
+            const noFilesMsg = fileList.querySelector('.no-files');
+            if (noFilesMsg) noFilesMsg.remove();
+            
+            for (let i = 0; i < files.length; i++) {
+                const file = files[i];
+                
+                // Check file type based on tool
+                if (tool === 'compress-pdf' || tool === 'pdf-to-word' || tool === 'merge-pdf') {
+                    if (!file.type.includes('pdf')) {
+                        alert('Please upload PDF files only for this tool.');
+                        continue;
+                    }
+                } else if (tool === 'image-compression') {
+                    if (!file.type.includes('image')) {
+                        alert('Please upload image files only for this tool.');
+                        continue;
+                    }
+                }
+                
+                // Create file item
+                const fileItem = document.createElement('div');
+                fileItem.className = 'file-item';
+                fileItem.innerHTML = `
+                    <div>
+                        <strong>${file.name}</strong>
+                        <div>${formatFileSize(file.size)}</div>
+                    </div>
+                    <div class="file-controls">
+                        <button class="control-btn move-up" title="Move up"><i class="fas fa-arrow-up"></i></button>
+                        <button class="control-btn move-down" title="Move down"><i class="fas fa-arrow-down"></i></button>
+                        <button class="control-btn remove-file" title="Remove"><i class="fas fa-times"></i></button>
+                    </div>
+                `;
+                
+                fileList.appendChild(fileItem);
+            }
+            
+            // Add event listeners to file controls
+            document.querySelectorAll('.remove-file').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    this.closest('.file-item').remove();
+                    
+                    // Show "no files" message if list is empty
+                    if (fileList.children.length === 0) {
+                        const noFilesMsg = document.createElement('p');
+                        noFilesMsg.className = 'no-files';
+                        noFilesMsg.textContent = 'No files uploaded yet. Files will appear here.';
+                        fileList.appendChild(noFilesMsg);
+                    }
+                });
+            });
+            
+            // Move up/down functionality for merge PDF tool
+            document.querySelectorAll('.move-up').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const item = this.closest('.file-item');
+                    const prevItem = item.previousElementSibling;
+                    if (prevItem) {
+                        item.parentNode.insertBefore(item, prevItem);
+                    }
+                });
+            });
+            
+            document.querySelectorAll('.move-down').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const item = this.closest('.file-item');
+                    const nextItem = item.nextElementSibling;
+                    if (nextItem) {
+                        item.parentNode.insertBefore(nextItem, item);
+                    }
+                });
+            });
+        }
+        
+        // Format file size
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+        
+        // Initialize page with some sample functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click event to footer tool links
+            document.querySelectorAll('.footer-section a[data-tool]').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const tool = this.getAttribute('data-tool');
+                    openToolModal(tool);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
